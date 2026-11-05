@@ -31,14 +31,17 @@ body {
 <p id="about_empty"></p>
 <p id="about">
 <h1>hi, i'm ava~</h1>
-<h1>artist, cat lover, and nature enthusiast.</h1>
-<h1>welcome to my page :D</h1>
 <body> 
-<strong> I like to think that my art is a manifestation of my inner child. 
-Curiousity, imagination, and whimsy are throughlines of my art. </strong> Common motifs are sprawling trees, colorful foliage, and snails that grow limbs and carry trinkets in their shells. I'm deeply inspired by nature and all of its living things. I primarily use watercolor, clay, and animation (stop-motion and 2d).
-<br/><br/>
-Recently, I've been inspired to create art that tells stories. I want to bring life to the flourishing universe I've been building. What do the snails in my art get up to? What do they think about or chat about, do they have jobs or favorite hobbies? And how can I imbue my art with the things I care about--solidarity, creative expression, inner peace, to name a few. 
-<br/><br/>
+
+
+
+<p>
+<strong>Based in West Hartford, CT, I am a multimedia artist with a background in computer science.</strong> My main mediums are watercolor, clay, digital art, and animation (2d and stop-motion). I also use clay, textile, acrylic, pastels, and ink. 
+</p>
+
+<p>
+My art is deeply inspired by nature. Common motifs are sprawling trees, colorful foliage, and snails that grow limbs and carry trinkets in their shells. My hope is that my art can spark curiosity and imagination in whoever is looking. In this pursuit, I've created paintings, snails out of clay, animations, and projects that combine all three. 
+</p>
 Anyway--I love talking about all things creative! Feel free to email me or message me on social media if you ever wanna chat. I am also always up to do a comission in any of the mediums I use. Check out my <a href="/portfolio">portfolio</a> or my <a href="/projects">selected projects</a> for examples.   
 </body>
 </p>

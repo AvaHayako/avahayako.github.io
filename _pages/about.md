@@ -30,19 +30,25 @@ body {
 
 <p id="about_empty"></p>
 <p id="about">
-<h1>hi, i'm ava~</h1>
+<h1>hi, i'm ava—<br>an artist embracing play and imagination.</h1>
 <body> 
 
-
-
 <p>
-<strong>Based in West Hartford, CT, I am a multimedia artist with a background in computer science.</strong> My main mediums are watercolor, clay, digital art, and animation (2d and stop-motion). I also use clay, textile, acrylic, pastels, and ink. 
+The art I make is inspired by nature and my inner-world. Trees are reimagined as colorful, sprawling things. Snails grow limbs and carry trinkets in their shells. My art is cozy and playful; it allows me to disengage with the chaos of the real world and tap into something healing and wholesome. I hope that my art can do the same for whoever's looking. 
+</p>
+<p>
+Based in CT, I am a multimedia artist with a background in computer science. I work with watercolor, clay, digital art, and animation (2d and stop-motion). I also play with textiles, acrylic, gouache, and pastels. I use social media to share my work and post creative visuals from time to time. 
 </p>
 
 <p>
-My art is deeply inspired by nature. Common motifs are sprawling trees, colorful foliage, and snails that grow limbs and carry trinkets in their shells. My hope is that my art can spark curiosity and imagination in whoever is looking. In this pursuit, I've created paintings, snails out of clay, animations, and projects that combine all three. 
+Anyway—I love talking about all things creative! Email me or message me on social media if you wanna chat or request a commission. Check out my <a href="/portfolio">portfolio</a> or my <a href="/projects">selected projects</a> for examples of my work. 
 </p>
-Anyway--I love talking about all things creative! Feel free to email me or message me on social media if you ever wanna chat. I am also always up to do a comission in any of the mediums I use. Check out my <a href="/portfolio">portfolio</a> or my <a href="/projects">selected projects</a> for examples.   
 </body>
 </p>
 </div>
+
+<!-- 
+<p>
+Based in CT, I am a multimedia artist with a background in computer science. My main mediums are watercolor, clay, digital art, and animation (2d and stop-motion). I also play with textiles, acrylic, pastels, and ink. 
+</p>
+ -->
